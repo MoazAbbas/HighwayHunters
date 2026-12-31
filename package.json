@@ -1,0 +1,20 @@
+{
+  "name": "highway-hunters",
+  "version": "1.9.0",
+  "private": true,
+  "type": "module",
+  "description": "A highway driving game for your browser's new tab page.",
+  "license": "MIT",
+  "scripts": {
+    "build": "node build.mjs",
+    "watch": "node build.mjs --watch",
+    "test": "node test/check.mjs"
+  },
+  "dependencies": {
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "playwright": "^1.56.0"
+  }
+}
